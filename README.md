@@ -1,2 +1,2 @@
-# OTI-CLAW
+# OTI-backend
 WEB APP
